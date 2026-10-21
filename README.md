@@ -49,7 +49,7 @@ I am ilana, a fullstack product designer and tech-driven founder with +11 years 
        🌊 Receiving help or helping others are not signs of weakness or trauma. 
        🛰️ I appreciate Self-Agency, Independence, Truth and Kindness.
        📝 There is always something to learn. 
-       🌹 Your life review is your life review. Ego will always question, especially when coming from bullying and the low astral plane.
+       🌹 Your life review is your life review. Ego will always question.
        🤍 Forever doubted by this planet's participants. Thank You Anyways. 
        🫀 All is an evolving spiritual process. Love guides, the roles evolve = the essence stays.
   
