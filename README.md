@@ -1,16 +1,5 @@
 🌞 🌴 🌬️ 🌻 vi✨ 🔥 🌊 🫀 
 
-🤍 access to 'spirit' does not equate to 'spiritually advanced'. There is always an echo in the akasha. Grateful with Spirit for this reincarnation and opportunity to be on Earth at this present time; appreciative of everyone on this path, the transitory, the doubters, the eternal, the auditors, the doers.
-🤍 current patterns: spiritual challenges, anchoring to spirit, creating astral flowers and heart-based merkabas.
-
-
-My company, World Tech, shapes how the world learns, travels, eats and invests. I am currently focused on refactoring highly valuable infrastructure and creating operating systems for the startup's service lines. 
-
-----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-I am ilana, a fullstack product designer and tech-driven founder with +11 years of experience across industries like edTech, govtech, climate fintech, web3 and financial markets. I like building solutions that improve or disrupt (for the better) our societies and 'the collective' while unleashing human potential at its full capacity. In this lifetime, I realized love is a quantum leap and everyone is interconnected. Our choices and intentions, while in system loops and parallel realities, are evolution opportunities for our souls to evolve and fulfill our agreements and life purposes. While I am not navigating mediums, armies, psychics and hypnotists, I like to create, travel and grow. Always appreciative of the groups I incarnate with. Thanks to all because our projections are our spiritual evolution.
-
-
 <b> 🧭 ilana == 'tree' </b>
                                     
          🫀💎 Spiritual integrity and actions are always registered regardless of the system participants, intentions and 'states'.
@@ -29,31 +18,7 @@ I am ilana, a fullstack product designer and tech-driven founder with +11 years 
         🫆 launched decentralized education initiatives to empower children and teenagers = https://vimeo.com/417870288/
         💎 launched Colombia Diversa's LGTBQ App (1st version): = https://celeste.colombiadiversa.org/        
 
-<b> Studies </b>
 
-        🚲 I studied business admin (bba + mba), information systems (mis) and ancient history (minor).
-        ☎️ I am fluent in Spanish, French and English - (learning Portuguese).
-        🧑‍🚀 I like studying the 'paranormal' - quantum, psyche, subtle planes, past lives ++ 
-        🔭 I like learning new things and traveling to new places.
-        💻 I became a self-taught fullstack product designer creating multiple apps [preferred]
-        🧰 I learned how to code apps with coding bootcamps as a student and as a teacher.
-
-
-<b> Beliefs, values, experiences and what I know to be true </b>
-  
-       🌹 I believe in the power of integrity, the integrity of intentions and the spirit world. 
-       🏄‍♀️ I know Love is the greatest force, beyond time and space.
-       🌠 We are souls visiting Gaia, temporarily, to create, reinvent ourselves and learn.
-       🤍 Before incarnating, our soul agrees to experience lessons during the lifetime.
-       🧮 Spiritual integrity is what we carry to future lifetimes - forever.
-       🌊 Receiving help or helping others are not signs of weakness or trauma. 
-       🛰️ I appreciate Self-Agency, Independence, Truth and Kindness.
-       📝 There is always something to learn. 
-       🌹 Your life review is your life review. Ego will always question.
-       🤍 Forever doubted by this planet's participants. Thank You Anyways. 
-       🫀 All is an evolving spiritual process. Love guides, the roles evolve = the essence stays.
-  
-       
 
 <p>🚀 <b>Tech Stack At The Moment </b></p>
 <p> <a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="42" height="42" /></a>
