@@ -1,15 +1,6 @@
 🌞 🌴 🌬️ 🌻 vi✨ 🔥 🌊 🫀 
 
-<b> 🧭 ilana == 'tree' </b>
-                                    
-         🫀💎 Spiritual integrity and actions are always registered regardless of the system participants, intentions and 'states'.
-         🪞 Your Life Review is your life review. People will misjudge you anyways. Be true to who you are and what you believe in.
-         ✨ Information from Spirit is a gift. Knowing something and choosing love despite it all is not an act of self-sabotage.
-         🫀 Creating from love at the core is ever-lasting, regardless of what is done to the creation or the creator. 
-         🔮 Sometimes you elevate yourself and others by choosing from love and freewill. Again, your life review is your life review.
-         
-
-<b> transitions </b>
+<b> 🧭 ilana == 'tree' </b>                          
 
         🚀 launched World Tech Makers, the 1st coding academy in LatAm; also launched from 🇨🇴 🇧🇷 🇨🇱 🇲🇽 🇪🇺 🇺🇸 
         🗺️ launched Nativo Digital to teach children how to code = https://vimeo.com/128600734/ 
