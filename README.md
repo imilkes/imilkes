@@ -16,7 +16,11 @@
         🔓 launched LatAm's 1st digital nomads visa to foster eco-tourism.
         ⛓️ launched the world's 1st climate wallet for geo-localized biodiversity climate assets on-chain.
         🫆 launched decentralized education initiatives to empower children and teenagers = https://vimeo.com/417870288/
-        💎 launched Colombia Diversa's LGTBQ App (1st version): = https://celeste.colombiadiversa.org/        
+        💎 launched Colombia Diversa's LGTBQ App (1st version): = https://celeste.colombiadiversa.org/   
+
+<b> My Career as a Quant + CTO </b>
+
+        
 
 
 
